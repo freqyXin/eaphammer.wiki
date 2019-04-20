@@ -31,14 +31,14 @@ Leverages a lightly modified version of hostapd-wpe (shoutout to Brad Anton for 
 * Support for SSID cloaking
 * Fast and automated PMKID attacks against PSK networks using hcxtools
 * Password spraying across multiple usernames against a single ESSID
-* New (as of Version 0.7.0)(latest)
-* EAPHammer's Cert Wizard has been expanded to provide users with the ability to create, import, and manage SSL certificates in a highly flexible manner. Cert Wizard's previous functionality has been preserved as Cert Wizard's Interactive Mode, which uses the same syntax as previous versions. See **XIII - Cert Wizard for additional details**.
+## New (as of Version 0.7.0)(latest)
+EAPHammer's Cert Wizard has been expanded to provide users with the ability to create, import, and manage SSL certificates in a highly flexible manner. Cert Wizard's previous functionality has been preserved as Cert Wizard's Interactive Mode, which uses the same syntax as previous versions. See **XIII - Cert Wizard for additional details**.
 
-**TLS / SSL Backwards Compatibility**
+## TLS / SSL Backwards Compatibility
 
 EAPHammer now uses a local build of libssl that exists independently of the systemwide install. This local version is compiled with support for SSLv3, allowing EAPHammer to be used against legacy clients without compromising the integrity of the attacker's operating system.
 
-**802.11a and 802.11n Support**
+## 802.11a and 802.11n Support
 
 EAPHammer now supports attacks against 802.11a and 802.11n networks. This includes the ability to create access points that support the following features:
 
