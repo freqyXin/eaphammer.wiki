@@ -3,7 +3,7 @@
 
 [Setup Guide](Setup-Guide)
 
-[Kali Setup Instructions](kali-setup-instructions)
+[Kali Setup Instructions](Kali-Setup-Instructions)
 
 [Other Distros](other-distros)
 Usage Guide
