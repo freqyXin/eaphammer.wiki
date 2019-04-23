@@ -9,14 +9,15 @@
 * Stealing RADIUS Credentials Using EAPHammer
 * Stealing AD Credentials Using Hostile Portal Attacks
 ### Indirect Wireless Pivots
+* Indirect Wireless Pivots
 * Performing Indirect Wireless Pivots Using Hostile Portal Attacks
 * Indirect Wireless Pivots - A Generalized Strategy
-V - Performing Captive Portal Attacks
-VI - Attacking 802.11n Networks
-VI.1 - 802.11n Basics - Creating Rogue APs with 20Mhz Channel Widths
-VI.2 - Controlling Channel Width, Enabling MIMO / Channel Bonding
-VI.3 - Advanced Usage: Specifying Primary and Secondary Channels, Channel Bonding
-VI.4 - Advanced Usage: Max Spatial Streams, SMPS, and More
+### Performing Captive Portal Attacks
+**Attacking 802.11n Networks**
+*  802.11n Basics - Creating Rogue APs with 20Mhz Channel Widths
+*  Controlling Channel Width, Enabling MIMO / Channel Bonding
+*  Advanced Usage: Specifying Primary and Secondary Channels, Channel Bonding
+*  Advanced Usage: Max Spatial Streams, SMPS, and More
 VII - Hardware Modes: 802.11b / 802.11g / 802.11a / 802.11n / etc
 VIII - Attacking WPA-EAP and WPA2-EAP Networks
 VIII.1 - Considerations When Attacking WPA2-EAP Networks
