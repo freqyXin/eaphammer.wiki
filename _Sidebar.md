@@ -3,7 +3,7 @@
 
 ### Setup Guide
 * [Kali Setup Instructions](Kali-Setup-Instructions)
-* [Other Distros](other-distros)
+* [Other Distros](Other-Distros)
 ### Usage Guide
 * x.509 Certificate Generation
 * Stealing RADIUS Credentials Using EAPHammer
