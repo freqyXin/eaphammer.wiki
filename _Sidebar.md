@@ -1,8 +1,7 @@
 # EAPHammer Wiki
 [Home](Home)
 
-[Setup Guide](Setup-Guide)
-
+## Setup Guide
 [Kali Setup Instructions](Kali-Setup-Instructions)
 
 [Other Distros](other-distros)
