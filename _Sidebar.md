@@ -7,10 +7,10 @@
 ### Usage Guide
 * x.509 Certificate Generation
 * Stealing RADIUS Credentials Using EAPHammer
-III - Stealing AD Credentials Using Hostile Portal Attacks
-IV - Indirect Wireless Pivots
-IV.1 - Performing Indirect Wireless Pivots Using Hostile Portal Attacks
-IV.2 - Indirect Wireless Pivots - A Generalized Strategy
+* Stealing AD Credentials Using Hostile Portal Attacks
+### Indirect Wireless Pivots
+* Performing Indirect Wireless Pivots Using Hostile Portal Attacks
+* Indirect Wireless Pivots - A Generalized Strategy
 V - Performing Captive Portal Attacks
 VI - Attacking 802.11n Networks
 VI.1 - 802.11n Basics - Creating Rogue APs with 20Mhz Channel Widths
