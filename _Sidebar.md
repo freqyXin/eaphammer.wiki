@@ -4,9 +4,9 @@
 ### Setup Guide
 * [Kali Setup Instructions](Kali-Setup-Instructions)
 * [Other Distros](other-distros)
-Usage Guide
-I - x.509 Certificate Generation
-II - Stealing RADIUS Credentials Using EAPHammer
+### Usage Guide
+* x.509 Certificate Generation
+* Stealing RADIUS Credentials Using EAPHammer
 III - Stealing AD Credentials Using Hostile Portal Attacks
 IV - Indirect Wireless Pivots
 IV.1 - Performing Indirect Wireless Pivots Using Hostile Portal Attacks
