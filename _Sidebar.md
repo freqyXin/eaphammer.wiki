@@ -1,4 +1,4 @@
-# EAPHammer Wiki
+## EAPHammer Wiki
 * [Home](Home)
 
 ### Setup Guide
