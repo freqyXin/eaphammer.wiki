@@ -1,10 +1,9 @@
 # EAPHammer Wiki
 [Home](Home)
 
-## Setup Guide
-[Kali Setup Instructions](Kali-Setup-Instructions)
-
-[Other Distros](other-distros)
+### Setup Guide
+* [Kali Setup Instructions](Kali-Setup-Instructions)
+* [Other Distros](other-distros)
 Usage Guide
 I - x.509 Certificate Generation
 II - Stealing RADIUS Credentials Using EAPHammer
