@@ -1,5 +1,5 @@
 # EAPHammer Wiki
-[Home](Home)
+* [Home](Home)
 
 ### Setup Guide
 * [Kali Setup Instructions](Kali-Setup-Instructions)
