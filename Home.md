@@ -1,4 +1,4 @@
-# Welcome to the eaphammer wiki!
+## Welcome to the EAPHammer wiki!
 **EAPhammer by Gabriel Ryan (s0lst1c3)**
 
 Foo
@@ -10,10 +10,10 @@ EAPHammer is a toolkit for performing targeted evil twin attacks against WPA2-En
 
 To illustrate how fast this tool is, here's an example of how to set up and execute a credential-stealing evil twin attack against a WPA2-TTLS network in just two commands:
 
-# Generate Certificates
+## Generate Certificates
 `./eaphammer --cert-wizard`
 
-# Launch Attack
+## Launch Attack
 `./eaphammer -i wlan0 --channel 4 --auth wpa --essid CorpWifi --creds`
 
 Leverages a lightly modified version of hostapd-wpe (shoutout to Brad Anton for creating the original), dnsmasq, asleap, hcxpcaptool and hcxdumptool for PMKID attacks, Responder, and Python 3.5+.
