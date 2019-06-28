@@ -14,7 +14,7 @@
 2. ### [Performing Captive Portal Attacks](Performing-Captive-Portal-Attacks)
 3. ### [Attacking 802.11n Networks](Attacking-802.11n-Networks)
 *  [802.11n Basics - Creating Rogue APs with 20Mhz Channel Widths](802.11n-Basics---Creating-Rogue-APs-with-20Mhz-Channel-Widths)
-*  Controlling Channel Width, Enabling MIMO / Channel Bonding
+*  [Controlling Channel Width, Enabling MIMO / Channel Bonding](Controlling-Channel-Width,-Enabling-MIMO-/-Channel-Bonding)
 *  Advanced Usage: Specifying Primary and Secondary Channels, Channel Bonding
 *  Advanced Usage: Max Spatial Streams, SMPS, and More
 4. ### Hardware Modes: 802.11b / 802.11g / 802.11a / 802.11n / etc
