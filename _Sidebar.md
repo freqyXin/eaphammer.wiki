@@ -17,7 +17,7 @@
 *  [Controlling Channel Width, Enabling MIMO / Channel Bonding](Controlling-Channel-Width,-Enabling-MIMO-/-Channel-Bonding)
 *  [Advanced Usage: Specifying Primary and Secondary Channels, Channel Bonding](https://github.com/freqyXin/eaphammer/wiki/Advanced-Usage:-Specifying-Primary-and-Secondary-Channels,-Channel-Bonding)
 *  [Advanced Usage: Max Spatial Streams, SMPS, and More]()
-4. ### [Hardware Modes: 802.11b / 802.11g / 802.11a / 802.11n / etc](Hardware-Modes:-802.11b-802.11g-802.11a-802.11n-etc)
+4. ### [Hardware Modes: 802.11b / 802.11g / 802.11a / 802.11n / etc](https://github.com/freqyXin/eaphammer/wiki/Hardware-Modes:-802.11b--802.11g--802.11a--802.11n--etc)
 5. ### Attacking WPA-EAP and WPA2-EAP Networks
 * Considerations When Attacking WPA2-EAP Networks
 * Using AutoCrack
