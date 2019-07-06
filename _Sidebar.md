@@ -21,7 +21,7 @@
 5. ### [Attacking WPA-EAP and WPA2-EAP Networks](Attacking-WPA-EAP-and-WPA2-EAP-Networks)
 * [Considerations When Attacking WPA2-EAP Networks](Considerations-When-Attacking-WPA2-EAP-Networks)
 * [Using AutoCrack](Using-AutoCrack)
-* EAPHammer User Database
+* [EAPHammer User Database](EAPHammer-User-Database)
   * Basic Usage
     * Listing Users
     * Adding Users BB 
