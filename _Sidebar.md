@@ -26,9 +26,9 @@
     * [Listing Users](Listing-Users)
     * [Adding Users](Adding-Users) 
     * [Deleting Users](Deleting-Users)
-    * Updating Users
-    * Search Filters
-    * Advanced Usage
+    * [Updating Users](Updating-Users)
+    * [Search Filters](Search-Filters)
+  * Advanced Usage
 6. ### ESSID Cloaking
 7. ### Using Karma
 8. ### PMKID Attacks Against WPA-PSK and WPA2-PSK Networks
