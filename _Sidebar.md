@@ -35,9 +35,9 @@
 9. ### [Password Spraying](Password-Spraying)
 10. ### [Cert Wizard](Cert-Wizard)
 * [Interactive Mode](Interactive-Mode)
-* Creating Certificates
-  * Self-signed Certificates
-  * Bootstrap Mode
+* [Creating Certificates](Creating-Certificates)
+  * [Self-signed Certificates](Self-signed-Certificates)
+  * [Bootstrap Mode](Bootstrap-Mode)
   * Using External CA Certs and Keys
   * Certificate Attributes
 * Importing Certificates and Keys
