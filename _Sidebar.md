@@ -29,8 +29,8 @@
     * [Updating Users](Updating-Users)
     * [Search Filters](Search-Filters)
   * [Advanced Usage](Advanced-Usage)
-6. ### ESSID Cloaking
-7. ### Using Karma
+6. ### [ESSID Cloaking](ESSID-Cloaking)
+7. ### [Using Karma](Using-Karma)
 8. ### PMKID Attacks Against WPA-PSK and WPA2-PSK Networks
 9. ### Password Spraying
 10. ### Cert Wizard
