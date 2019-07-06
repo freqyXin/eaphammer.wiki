@@ -25,7 +25,7 @@
   * Basic Usage
     * [Listing Users](Listing-Users)
     * [Adding Users](Adding-Users) 
-    * Deleting Users
+    * [Deleting Users](Deleting-Users)
     * Updating Users
     * Search Filters
     * Advanced Usage
