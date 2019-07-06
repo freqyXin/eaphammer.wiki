@@ -33,7 +33,7 @@
 7. ### [Using Karma](Using-Karma)
 8. ### PMKID Attacks Against WPA-PSK and WPA2-PSK Networks
 9. ### [Password Spraying](Password-Spraying)
-10. ### Cert Wizard
+10. ### [Cert Wizard](Cert-Wizard)
 * Interactive Mode
 * Creating Certificates
   * Self-signed Certificates
