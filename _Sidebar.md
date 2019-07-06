@@ -23,7 +23,7 @@
 * [Using AutoCrack](Using-AutoCrack)
 * [EAPHammer User Database](EAPHammer-User-Database)
   * Basic Usage
-    * Listing Users
+    * [Listing Users](Listing-Users)
     * Adding Users BB 
     * Deleting Users
     * Updating Users
