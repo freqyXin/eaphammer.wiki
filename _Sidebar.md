@@ -24,7 +24,7 @@
 * [EAPHammer User Database](EAPHammer-User-Database)
   * Basic Usage
     * [Listing Users](Listing-Users)
-    * Adding Users BB 
+    * [Adding Users](Adding-Users) 
     * Deleting Users
     * Updating Users
     * Search Filters
