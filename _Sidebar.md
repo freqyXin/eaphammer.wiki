@@ -23,12 +23,12 @@
 * [Using AutoCrack](Using-AutoCrack)
 * EAPHammer User Database
   * Basic Usage
-  * Listing Users
-  * Adding Users BB 
-  * Deleting Users
-  * Updating Users
-  * Search Filters
-  * Advanced Usage
+    * Listing Users
+    * Adding Users BB 
+    * Deleting Users
+    * Updating Users
+    * Search Filters
+    * Advanced Usage
 6. ### ESSID Cloaking
 7. ### Using Karma
 8. ### PMKID Attacks Against WPA-PSK and WPA2-PSK Networks
