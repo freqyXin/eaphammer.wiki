@@ -1,1 +1,1 @@
-To update a user's password (or other attribute), just use the --add flag. The existing user entry will be updated to reflect your modifications.
+To update a user's password (or other attribute), just use the `--add` flag. The existing user entry will be updated to reflect your modifications.
