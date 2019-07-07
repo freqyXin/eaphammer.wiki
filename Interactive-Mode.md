@@ -3,9 +3,10 @@ This is Cert Wizard's default mode of operation. It can be activated by using ei
 Interactive mode walks the user through a series of guided prompts in order to create a self-signed server certificate and private key, which are added to EAPHammer's static configuration.
 
 Example:
-
-`./eaphammer --cert-wizard`
-
+```
+./eaphammer --cert-wizard
+```
 OR
-
-`./eaphammer --cert-wizard interactive`
+```
+./eaphammer --cert-wizard interactive
+```
