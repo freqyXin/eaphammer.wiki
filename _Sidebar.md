@@ -44,5 +44,5 @@
   * [Password Protected Private Keys](Password-Protected-Private-Keys)
 * [Listing Previously Imported or Created Certificates](Listing-Previously-Imported-or-Created-Certificates)
 * [Regenerating Diffie Hellman (DH) Parameters](Regenerating-Diffie-Hellman-(DH)-Parameters)
-* Overriding EAPHammer's Static Configuration
+* [Overriding EAPHammer's Static Configuration](Overriding-EAPHammer's-Static-Configuration)
 11. ### Advanced Granular Controls
