@@ -2,5 +2,6 @@ Certificates are required to perform any attack against networks that use EAP-PE
 
 To launch eaphammer's certificate wizard, just use the command shown below.
 
-
-`./eaphammer --cert-wizard`
+```
+./eaphammer --cert-wizard
+```
