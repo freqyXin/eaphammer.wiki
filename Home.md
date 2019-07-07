@@ -35,12 +35,37 @@ Leverages a [lightly modified](https://github.com/s0lst1c3/hostapd-eaphammer) ve
 * Support for SSID cloaking
 * Fast and automated PMKID attacks against PSK networks using hcxtools
 * Password spraying across multiple usernames against a single ESSID
-### New (as of Version 0.7.0)(latest)
-EAPHammer's Cert Wizard has been expanded to provide users with the ability to create, import, and manage SSL certificates in a highly flexible manner. Cert Wizard's previous functionality has been preserved as Cert Wizard's Interactive Mode, which uses the same syntax as previous versions. See **XIII - Cert Wizard for additional details**.
+### New (as of Version 1.3.0)(latest):
+EAPHammer now supports logging for EAP-MD5,EAP-PEAP/MD5, and EAP-TTLS/MD5.
+
+### GTC Downgrade Attacks
+EAPHammer will now automatically attempt a GTC Downgrade attack against connected clients in an attempt to capture plaintext credentials (see: [https://www.youtube.com/watch?v=-uqTqJwTFyU&feature=youtu.be&t=22m34s](https://www.youtube.com/watch?v=-uqTqJwTFyU&feature=youtu.be&t=22m34s)).
+
+
+### Improved Certificate Handling
+
+EAPHammer's Cert Wizard has been expanded to provide users with the ability to create, import, and manage SSL certificates in a highly flexible manner. Cert Wizard's previous functionality has been preserved as Cert Wizard's Interactive Mode, which uses the same syntax as previous versions. See [Cert Wizard](Cert-Wizard) for additional details.
 
 ### TLS / SSL Backwards Compatibility
 
 EAPHammer now uses a local build of libssl that exists independently of the systemwide install. This local version is compiled with support for SSLv3, allowing EAPHammer to be used against legacy clients without compromising the integrity of the attacker's operating system.
+
+### Supported EAP Methods
+EAPHammer supports the following EAP methods:
+
+* EAP-PEAP/MSCHAPv2
+* EAP-PEAP/GTC
+* EAP-PEAP/MD5
+* EAP-TTLS/PAP
+* EAP-TTLS/MSCHAP
+* EAP-TTLS/MSCHAPv2
+* EAP-TTLS/MSCHAPv2 (no EAP)
+* EAP-TTLS/CHAP
+* EAP-TTLS/MD5
+* EAP-TTLS/GTC
+* EAP-MD5
+
+
 
 ### 802.11a and 802.11n Support
 
@@ -57,6 +82,6 @@ EAPHammer now supports attacks against 802.11a and 802.11n networks. This includ
 * HT power management
 ## Upcoming Features
 * Perform seamless MITM attacks with partial HSTS bypasses
-* directed rogue AP attacks (deauth then evil twin from PNL, deauth then karma + ACL)
+* Directed rogue AP attacks (deauth then evil twin from PNL, deauth then karma + ACL)
 * Integrated website cloner for cloning captive portal login pages
 * Integrated HTTP server for captive portals
