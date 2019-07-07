@@ -12,21 +12,15 @@ The following flags are used to set specific certificate attributes, and are opt
 * **--org-unit** - Specify certificate org unit attribute
 * **--email** - Specify certificate emailAddress attribute
 For example, the following command generates and imports a self-signed certificate with these specific attributes:
-
-`./eaphammer --bootstrap \`
-
- `--country US\`
-
- `--state Washington\`
-
- `--locale Seattle\`
-
- `--org BigScaryEDRVendor\`
-
- `--org-unit Legal\`
-
- `--email bugreport@bsevendor.com`
-
+```
+./eaphammer --bootstrap
+ --country US
+ --state Washington
+ --locale Seattle
+ --org BigScaryEDRVendor
+ --org-unit Legal
+ --email bugreport@bsevendor.com
+```
 Cert Wizard also has a number of advanced options that can be used during cert creation:
 
 * **—not-before** - Specify datetime on which cert should become active.
