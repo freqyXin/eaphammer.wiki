@@ -38,7 +38,7 @@
 * [Creating Certificates](Creating-Certificates)
   * [Self-signed Certificates](Self-signed-Certificates)
   * [Bootstrap Mode](Bootstrap-Mode)
-  * Using External CA Certs and Keys
+  * [Using External CA Certs and Keys](Using-External-CA-Certs-and-Keys)
   * Certificate Attributes
 * Importing Certificates and Keys
   * Password Protected Private Keys
