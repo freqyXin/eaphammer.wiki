@@ -1,6 +1,6 @@
-You can use search filters to narrow the output of the --list flag and to delete multiple users using the --delete flag.
+You can use search filters to narrow the output of the `--list` flag and to delete multiple users using the `--delete` flag.
 
-Filter options for --list and --delete:
+Filter options for `--list` and `--delete`:
 
 * **--by-phase PHASE** - Filter by phase (1 or 2).
 * **--identity-is IDENTITY** - Filter by identity (exact match)
