@@ -1,6 +1,6 @@
-_Note: this is an Advanced Usage section. The command line options demonstrated in this section can be revealed using eaphammer's advanced help module: ./eaphammer -hh_
+_Note: this is an Advanced Usage section. The command line options demonstrated in this section can be revealed using eaphammer's advanced help module: `./eaphammer -hh`_
 
-As we described in [VI.1 - 802.11n Basics - Creating Rogue APs with 20Mhz Channel Widths](VI.1---802.11n-Basics---Creating-Rogue-APs-with-20Mhz-Channel-Widths), access points with a channel width greater than 20MHz are created using a process known as Channel Bonding. Simply put: Channel Bonding is the process of combining two 20MHz channels to create a channel that is 40MHz wide. This allows for greater throughput. The two 20MHz channels are referred to as the primary and secondary channel, respectively.
+As we described in [802.11n Basics - Creating Rogue APs with 20Mhz Channel Widths](VI.1---802.11n-Basics---Creating-Rogue-APs-with-20Mhz-Channel-Widths), access points with a channel width greater than 20MHz are created using a process known as Channel Bonding. Simply put: Channel Bonding is the process of combining two 20MHz channels to create a channel that is 40MHz wide. This allows for greater throughput. The two 20MHz channels are referred to as the primary and secondary channel, respectively.
 
 The primary channel is specified using the --channel flag. The secondary channel is automatically calculated at a 20MHz offset from the primary channel.
 
