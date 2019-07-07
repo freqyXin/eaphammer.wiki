@@ -1,4 +1,4 @@
-Aside from --identity, --password, and --nt-hash, you probably won't need to use these options except for rare edge cases. However, they are there if you need them.
+Aside from `--identity`, `--password`, and `--nt-hash`, you probably won't need to use these options except for rare edge cases. However, they are there if you need them.
 
 Options for adding a user to database:
 
