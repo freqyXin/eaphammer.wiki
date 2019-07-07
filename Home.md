@@ -7,18 +7,18 @@
 
 Supports Python 3.5+.
 
-Overview
+## Overview
 EAPHammer is a toolkit for performing targeted evil twin attacks against WPA2-Enterprise networks. It is designed to be used in full scope wireless assessments and red team engagements. As such, focus is placed on providing an easy-to-use interface that can be leveraged to execute powerful wireless attacks with minimal manual configuration. 
 
 To illustrate how fast this tool is, here's an example of how to set up and execute a credential-stealing evil twin attack against a WPA2-TTLS network in just two commands:
+```
+# Generate Certificates
+./eaphammer --cert-wizard
 
-## Generate Certificates
-`./eaphammer --cert-wizard`
-
-## Launch Attack
-`./eaphammer -i wlan0 --channel 4 --auth wpa --essid CorpWifi --creds`
-
-Leverages a lightly modified version of hostapd-wpe (shoutout to Brad Anton for creating the original), dnsmasq, asleap, hcxpcaptool and hcxdumptool for PMKID attacks, Responder, and Python 3.5+.
+# Launch Attack
+./eaphammer -i wlan0 --channel 4 --auth wpa --essid CorpWifi --creds
+```
+Leverages a [lightly modified](https://github.com/s0lst1c3/hostapd-eaphammer) version of [hostapd-wpe](https://github.com/opensecurityresearch/hostapd-wpe) (shoutout to [Brad Anton](https://github.com/brad-anton) for creating the original), dnsmasq, [asleap](https://github.com/joswr1ght/asleap), [hcxpcaptool](https://github.com/ZerBea/hcxtools) and [hcxdumptool](https://github.com/ZerBea/hcxdumptool) for PMKID attacks, [Responder](https://github.com/SpiderLabs/Responder), and Python 3.5+.
 
 ## Features
 * Steal RADIUS credentials from WPA-EAP and WPA2-EAP networks.
@@ -35,14 +35,14 @@ Leverages a lightly modified version of hostapd-wpe (shoutout to Brad Anton for 
 * Support for SSID cloaking
 * Fast and automated PMKID attacks against PSK networks using hcxtools
 * Password spraying across multiple usernames against a single ESSID
-## New (as of Version 0.7.0)(latest)
+### New (as of Version 0.7.0)(latest)
 EAPHammer's Cert Wizard has been expanded to provide users with the ability to create, import, and manage SSL certificates in a highly flexible manner. Cert Wizard's previous functionality has been preserved as Cert Wizard's Interactive Mode, which uses the same syntax as previous versions. See **XIII - Cert Wizard for additional details**.
 
-## TLS / SSL Backwards Compatibility
+### TLS / SSL Backwards Compatibility
 
 EAPHammer now uses a local build of libssl that exists independently of the systemwide install. This local version is compiled with support for SSLv3, allowing EAPHammer to be used against legacy clients without compromising the integrity of the attacker's operating system.
 
-## 802.11a and 802.11n Support
+### 802.11a and 802.11n Support
 
 EAPHammer now supports attacks against 802.11a and 802.11n networks. This includes the ability to create access points that support the following features:
 
