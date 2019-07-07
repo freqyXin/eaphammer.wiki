@@ -40,7 +40,7 @@
   * [Bootstrap Mode](Bootstrap-Mode)
   * [Using External CA Certs and Keys](Using-External-CA-Certs-and-Keys)
   * [Certificate Attributes](Certificate-Attributes)
-* Importing Certificates and Keys
+* [Importing Certificates and Keys](Importing-Certificates-and-Keys)
   * Password Protected Private Keys
 * Listing Previously Imported or Created Certificates
 * Regenerating Diffie Hellman (DH) Parameters
