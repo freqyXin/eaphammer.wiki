@@ -18,24 +18,24 @@ Once you have installed each of the dependencies listed in `kali-dependencies.tx
 * apache2
 
 **Compile hostapd using the following commands:**
+```
+cd local/hostapd-eaphammer/hostapd
 
-`cd local/hostapd-eaphammer/hostapd`
-
-`make hostapd-eaphammer_lib`
-
+make hostapd-eaphammer_lib
+```
 **Open settings/core/eaphammer.ini in the text editor of your choice and edit the following lines so that to values that work for your distro:**
+```
+# change this to False if you cannot/will not use systemd
 
-`# change this to False if you cannot/will not use systemd`
+use_systemd = True
 
-`use_systemd = True`
+# change this to 'NetworkManager' if necessary
 
-`# change this to 'NetworkManager' if necessary`
+network_manager = 'network-manager'
 
-`network_manager = 'network-manager'`
+# change this 'httpd' if necessary
 
-`# change this 'httpd' if necessary`
-
-`httpd = 'apache2'`
-
+httpd = 'apache2'
+```
 
 Finally, if you're interested in using the Autocrack feature, figure out how to get a working asleap binary installed on your system.
